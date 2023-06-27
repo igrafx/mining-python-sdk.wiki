@@ -28,13 +28,15 @@ The model graph represents all of the ways a bank loan application can be handle
 
 This model graph can be acessed in two formats: either in a basic format where the only vertices are tasks, or in a BMPN-like structure with AND and XOR gateways to better illustrate the process flow. This second model can be accessed by passing a gateways=True parameter to the graph function.
 
-The model graph in its basic format
-The model graph in its basic format
+![Basic Model Graph](https://github.com/igrafx/mining-python-sdk/blob/dev/imgs/regular.svg)
 
-The model graph in its BPMN-like format
-The model graph in its BPMN-like format
+The model graph in its basic format.
+
+![BPMN Model Graph](https://github.com/igrafx/mining-python-sdk/blob/dev/imgs/bpmn.svg)
+
+The model graph in its BPMN-like format.
 
 Each GraphInstance, in turn, represents the path through the [model](https://igrafx.gitlab.io/logpickr/logpickr-sdk/moduledocs/Graphs) taken by a single process. Each [project](https://igrafx.gitlab.io/logpickr/logpickr-sdk/moduledocs/workgroup.html#Projects) has a list of processes, and for every proccess there exists a graph instance. Similarly to the model graphs, the edges represent the path taken by the process through the possible events. This GraphInstance could be obtained detailed with gateways by passing a detailed=True parameter to the graphInstance function.
 
-A process/instance graph
+[A process graph](https://github.com/igrafx/mining-python-sdk/blob/dev/imgs/processgraph.svg)
 The process graph represents how one specific process (one client here) went through the loan application process
