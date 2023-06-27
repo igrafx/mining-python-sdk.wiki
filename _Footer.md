@@ -1,0 +1,1 @@
+The iGrafx P360 Live Mining SDK is presented to you by the iGrafx Team.
