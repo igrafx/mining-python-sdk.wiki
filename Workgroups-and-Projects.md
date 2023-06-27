@@ -1,5 +1,3 @@
-## Workgroups and Projects
-
 The first step of using the iGrafx P360 Live Mining SDK will be to **create a workgroup**, 
 using the credentials you copied from **Process Explorer 360**:
 ```python
