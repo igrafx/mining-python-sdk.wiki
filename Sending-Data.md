@@ -24,6 +24,8 @@ It is important to note that aside from the ```file_type```(which can be set to 
 the ```sheet_name```(which is optional), the attributes above are set by default.
 That means that unless the value of your attribute is different, you do not need to set it.
 
+## Column Mapping
+
 Now, a column mapping can be created:
 ```` python
 column_list = [
@@ -48,6 +50,8 @@ Afterwards, the column mapping can be added:
 my_project.add_column_mapping(filestructure, column_mapping)
 ````
 
+## Add Files
+
 Finally, you can add CSV, XLSX or XLS files:
 ```` python
 wg = Workgroup(w_id, w_key, api_url, auth_url)
@@ -68,6 +72,8 @@ column_mapping = ColumnMapping(column_list)
 p.add_column_mapping(filestructure, column_mapping)
 p.add_file("ExcelExample.xlsx")
 ````
+
+## Grouped Tasks
 
 Furthermore, grouped tasks can also be declared if needed.
 If a grouped task is created in a column, there must be grouped tasks declared in other columns as well as they cannot function individually:
