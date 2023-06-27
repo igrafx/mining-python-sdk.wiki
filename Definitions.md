@@ -22,9 +22,9 @@ Datasources allow you to perform custom SQL requests to the Druid databases cont
 
 Each [project](https://igrafx.gitlab.io/logpickr/logpickr-sdk/moduledocs/workgroup.html#Projects) has a single model graph, which is sometimes referred to as the model. This graph represents the whole of the organization whose processes you’re analyzing. Each node is an event, and every edge represents a possible transition between two events.
 
+![Model Graph](https://github.com/igrafx/mining-python-sdk/blob/dev/imgs/modelgraph.svg)
 
-![](https://igrafx.gitlab.io/logpickr/logpickr-sdk/_images/modelgraph.svg)
-The model graph represents all of the ways a bank loan application can be handled
+The model graph represents all of the ways a bank loan application can be handled.
 
 This model graph can be acessed in two formats: either in a basic format where the only vertices are tasks, or in a BMPN-like structure with AND and XOR gateways to better illustrate the process flow. This second model can be accessed by passing a gateways=True parameter to the graph function.
 
