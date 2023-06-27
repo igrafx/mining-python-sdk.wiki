@@ -36,3 +36,20 @@ poetry install
 
 The [pyproject.toml](pyproject.toml) contains the projects details and all of the necessary dependencies.
 If you wish, you can see the versions of the packages used in it.
+
+## Getting Started
+
+First, open up **Process Explorer 360**, and go to your 
+[workgroup](https://igrafx.gitlab.io/logpickr/logpickr-sdk/moduledocs/workgroup.html#workgroups) settings. 
+In the settings page, go to the **Public API** tab. There, you should see your **workgroup's ID** and **secret key**. 
+These are the values that will be used by the SDK to log in to the iGrafx P360 Live Mining API.
+
+![settings](https://github.com/igrafx/mining-python-sdk/blob/dev/imgs/settings.PNG)
+
+
+### To begin:
+Go ahead and **import** the package:
+```python
+import igrafx_mining_sdk as igx   # the 'as igx' is entirely optional, but it will make the rest of our code much more readable
+```
+
