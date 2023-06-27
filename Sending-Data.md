@@ -26,7 +26,7 @@ That means that unless the value of your attribute is different, you do not need
 
 ## Column Mapping
 
-Now, a column mapping can be created:
+A column mapping can be created:
 ```` python
 column_list = [
             Column('<Column name>', <Column index>, <Column Type>),
@@ -52,7 +52,7 @@ my_project.add_column_mapping(filestructure, column_mapping)
 
 ## Add Files
 
-Finally, you can add CSV, XLSX or XLS files:
+You can also add CSV, XLSX or XLS files:
 ```` python
 wg = Workgroup(w_id, w_key, api_url, auth_url)
 p = Project("<Your Project ID>", wg.api_connector)
